@@ -1,0 +1,1070 @@
+{
+ "agents": {
+  "gekko": {
+   "name": "Gekko",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/gekko.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Mosh Pit",
+     "icon": "/assets/valorant-api/abilities/gekko-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Wingman",
+     "icon": "/assets/valorant-api/abilities/gekko-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Dizzy",
+     "icon": "/assets/valorant-api/abilities/gekko-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Thrash",
+     "icon": "/assets/valorant-api/abilities/gekko-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Globule",
+     "icon": null
+    }
+   ]
+  },
+  "fade": {
+   "name": "Fade",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/fade.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Prowler",
+     "icon": "/assets/valorant-api/abilities/fade-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Seize",
+     "icon": "/assets/valorant-api/abilities/fade-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Haunt",
+     "icon": "/assets/valorant-api/abilities/fade-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Nightfall",
+     "icon": "/assets/valorant-api/abilities/fade-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Terror Trails",
+     "icon": null
+    }
+   ]
+  },
+  "breach": {
+   "name": "Breach",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/breach.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Aftershock",
+     "icon": "/assets/valorant-api/abilities/breach-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Flashpoint",
+     "icon": "/assets/valorant-api/abilities/breach-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Fault Line",
+     "icon": "/assets/valorant-api/abilities/breach-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Rolling Thunder",
+     "icon": "/assets/valorant-api/abilities/breach-x.png"
+    }
+   ]
+  },
+  "deadlock": {
+   "name": "Deadlock",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/deadlock.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Barrier Mesh",
+     "icon": "/assets/valorant-api/abilities/deadlock-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Sonic Sensor",
+     "icon": "/assets/valorant-api/abilities/deadlock-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "GravNet",
+     "icon": "/assets/valorant-api/abilities/deadlock-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Annihilation",
+     "icon": "/assets/valorant-api/abilities/deadlock-x.png"
+    }
+   ]
+  },
+  "tejo": {
+   "name": "Tejo",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/tejo.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Stealth Drone",
+     "icon": "/assets/valorant-api/abilities/tejo-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Special Delivery",
+     "icon": "/assets/valorant-api/abilities/tejo-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Guided Salvo",
+     "icon": "/assets/valorant-api/abilities/tejo-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Armageddon",
+     "icon": "/assets/valorant-api/abilities/tejo-x.png"
+    }
+   ]
+  },
+  "raze": {
+   "name": "Raze",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/raze.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Boom Bot",
+     "icon": "/assets/valorant-api/abilities/raze-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Blast Pack",
+     "icon": "/assets/valorant-api/abilities/raze-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Paint Shells",
+     "icon": "/assets/valorant-api/abilities/raze-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Showstopper",
+     "icon": "/assets/valorant-api/abilities/raze-x.png"
+    }
+   ]
+  },
+  "chamber": {
+   "name": "Chamber",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/chamber.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Trademark",
+     "icon": "/assets/valorant-api/abilities/chamber-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Headhunter",
+     "icon": "/assets/valorant-api/abilities/chamber-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Rendezvous",
+     "icon": "/assets/valorant-api/abilities/chamber-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Tour De Force",
+     "icon": "/assets/valorant-api/abilities/chamber-x.png"
+    }
+   ]
+  },
+  "kayo": {
+   "name": "KAY/O",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/kayo.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "FRAG/ment",
+     "icon": "/assets/valorant-api/abilities/kayo-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "FLASH/drive",
+     "icon": "/assets/valorant-api/abilities/kayo-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "ZERO/point",
+     "icon": "/assets/valorant-api/abilities/kayo-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "NULL/cmd",
+     "icon": "/assets/valorant-api/abilities/kayo-x.png"
+    }
+   ]
+  },
+  "skye": {
+   "name": "Skye",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/skye.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Regrowth",
+     "icon": "/assets/valorant-api/abilities/skye-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Trailblazer",
+     "icon": "/assets/valorant-api/abilities/skye-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Guiding Light",
+     "icon": "/assets/valorant-api/abilities/skye-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Seekers",
+     "icon": "/assets/valorant-api/abilities/skye-x.png"
+    }
+   ]
+  },
+  "cypher": {
+   "name": "Cypher",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/cypher.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Trapwire",
+     "icon": "/assets/valorant-api/abilities/cypher-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Cyber Cage",
+     "icon": "/assets/valorant-api/abilities/cypher-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Spycam",
+     "icon": "/assets/valorant-api/abilities/cypher-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Neural Theft",
+     "icon": "/assets/valorant-api/abilities/cypher-x.png"
+    }
+   ]
+  },
+  "sova": {
+   "name": "Sova",
+   "role": "Initiator",
+   "icon": "/assets/valorant-api/agents/sova.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Owl Drone",
+     "icon": "/assets/valorant-api/abilities/sova-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Shock Bolt",
+     "icon": "/assets/valorant-api/abilities/sova-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Recon Bolt",
+     "icon": "/assets/valorant-api/abilities/sova-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Hunter's Fury",
+     "icon": "/assets/valorant-api/abilities/sova-x.png"
+    }
+   ]
+  },
+  "miks": {
+   "name": "Miks",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/miks.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "M-pulse",
+     "icon": "/assets/valorant-api/abilities/miks-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Harmonize",
+     "icon": "/assets/valorant-api/abilities/miks-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Waveform",
+     "icon": "/assets/valorant-api/abilities/miks-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Bassquake",
+     "icon": "/assets/valorant-api/abilities/miks-x.png"
+    }
+   ]
+  },
+  "killjoy": {
+   "name": "Killjoy",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/killjoy.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Nanoswarm",
+     "icon": "/assets/valorant-api/abilities/killjoy-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "ALARMBOT",
+     "icon": "/assets/valorant-api/abilities/killjoy-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "TURRET",
+     "icon": "/assets/valorant-api/abilities/killjoy-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Lockdown",
+     "icon": "/assets/valorant-api/abilities/killjoy-x.png"
+    }
+   ]
+  },
+  "harbor": {
+   "name": "Harbor",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/harbor.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Storm Surge",
+     "icon": "/assets/valorant-api/abilities/harbor-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "High Tide",
+     "icon": "/assets/valorant-api/abilities/harbor-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Cove",
+     "icon": "/assets/valorant-api/abilities/harbor-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Reckoning",
+     "icon": "/assets/valorant-api/abilities/harbor-x.png"
+    }
+   ]
+  },
+  "vyse": {
+   "name": "Vyse",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/vyse.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Razorvine",
+     "icon": "/assets/valorant-api/abilities/vyse-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Shear",
+     "icon": "/assets/valorant-api/abilities/vyse-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Arc Rose",
+     "icon": "/assets/valorant-api/abilities/vyse-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Steel Garden",
+     "icon": "/assets/valorant-api/abilities/vyse-x.png"
+    }
+   ]
+  },
+  "viper": {
+   "name": "Viper",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/viper.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Snake Bite",
+     "icon": "/assets/valorant-api/abilities/viper-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Poison Cloud",
+     "icon": "/assets/valorant-api/abilities/viper-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Toxic Screen",
+     "icon": "/assets/valorant-api/abilities/viper-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Viper's Pit",
+     "icon": "/assets/valorant-api/abilities/viper-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Toxin",
+     "icon": null
+    }
+   ]
+  },
+  "hush": {
+   "name": "Hush",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/hush.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Flow",
+     "icon": "/assets/valorant-api/abilities/hush-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Flashbulb",
+     "icon": "/assets/valorant-api/abilities/hush-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Displacement",
+     "icon": "/assets/valorant-api/abilities/hush-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Suspension",
+     "icon": "/assets/valorant-api/abilities/hush-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Telekinesis",
+     "icon": "/assets/valorant-api/abilities/hush-passive.png"
+    }
+   ]
+  },
+  "phoenix": {
+   "name": "Phoenix",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/phoenix.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Blaze",
+     "icon": "/assets/valorant-api/abilities/phoenix-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Hot Hands",
+     "icon": "/assets/valorant-api/abilities/phoenix-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Curveball",
+     "icon": "/assets/valorant-api/abilities/phoenix-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Run it Back",
+     "icon": "/assets/valorant-api/abilities/phoenix-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Inner Fire",
+     "icon": null
+    }
+   ]
+  },
+  "veto": {
+   "name": "Veto",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/veto.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Crosscut",
+     "icon": "/assets/valorant-api/abilities/veto-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Chokehold",
+     "icon": "/assets/valorant-api/abilities/veto-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Interceptor",
+     "icon": "/assets/valorant-api/abilities/veto-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Evolution",
+     "icon": "/assets/valorant-api/abilities/veto-x.png"
+    }
+   ]
+  },
+  "astra": {
+   "name": "Astra",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/astra.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Gravity Well",
+     "icon": "/assets/valorant-api/abilities/astra-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Nova Pulse",
+     "icon": "/assets/valorant-api/abilities/astra-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Nebula",
+     "icon": "/assets/valorant-api/abilities/astra-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Cosmic Divide",
+     "icon": "/assets/valorant-api/abilities/astra-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Astral Form",
+     "icon": "/assets/valorant-api/abilities/astra-passive.png"
+    }
+   ]
+  },
+  "brimstone": {
+   "name": "Brimstone",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/brimstone.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Stim Beacon",
+     "icon": "/assets/valorant-api/abilities/brimstone-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Incendiary",
+     "icon": "/assets/valorant-api/abilities/brimstone-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Sky Smoke",
+     "icon": "/assets/valorant-api/abilities/brimstone-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Orbital Strike",
+     "icon": "/assets/valorant-api/abilities/brimstone-x.png"
+    }
+   ]
+  },
+  "iso": {
+   "name": "Iso",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/iso.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Contingency",
+     "icon": "/assets/valorant-api/abilities/iso-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Undercut",
+     "icon": "/assets/valorant-api/abilities/iso-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Double Tap",
+     "icon": "/assets/valorant-api/abilities/iso-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Kill Contract",
+     "icon": "/assets/valorant-api/abilities/iso-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Focus",
+     "icon": null
+    }
+   ]
+  },
+  "clove": {
+   "name": "Clove",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/clove.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Pick-me-up",
+     "icon": "/assets/valorant-api/abilities/clove-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Meddle",
+     "icon": "/assets/valorant-api/abilities/clove-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Ruse",
+     "icon": "/assets/valorant-api/abilities/clove-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Not Dead Yet",
+     "icon": "/assets/valorant-api/abilities/clove-x.png"
+    }
+   ]
+  },
+  "neon": {
+   "name": "Neon",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/neon.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Fast Lane",
+     "icon": "/assets/valorant-api/abilities/neon-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Relay Bolt",
+     "icon": "/assets/valorant-api/abilities/neon-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "High Gear",
+     "icon": "/assets/valorant-api/abilities/neon-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Overdrive",
+     "icon": "/assets/valorant-api/abilities/neon-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Battery",
+     "icon": null
+    }
+   ]
+  },
+  "yoru": {
+   "name": "Yoru",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/yoru.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "FAKEOUT",
+     "icon": "/assets/valorant-api/abilities/yoru-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "BLINDSIDE",
+     "icon": "/assets/valorant-api/abilities/yoru-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "GATECRASH",
+     "icon": "/assets/valorant-api/abilities/yoru-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "DIMENSIONAL DRIFT",
+     "icon": "/assets/valorant-api/abilities/yoru-x.png"
+    }
+   ]
+  },
+  "waylay": {
+   "name": "Waylay",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/waylay.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Saturate",
+     "icon": "/assets/valorant-api/abilities/waylay-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Lightspeed",
+     "icon": "/assets/valorant-api/abilities/waylay-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Refract",
+     "icon": "/assets/valorant-api/abilities/waylay-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Convergent Paths",
+     "icon": "/assets/valorant-api/abilities/waylay-x.png"
+    }
+   ]
+  },
+  "sage": {
+   "name": "Sage",
+   "role": "Sentinel",
+   "icon": "/assets/valorant-api/agents/sage.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Barrier Orb",
+     "icon": "/assets/valorant-api/abilities/sage-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Slow Orb",
+     "icon": "/assets/valorant-api/abilities/sage-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Healing Orb",
+     "icon": "/assets/valorant-api/abilities/sage-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Resurrection",
+     "icon": "/assets/valorant-api/abilities/sage-x.png"
+    }
+   ]
+  },
+  "reyna": {
+   "name": "Reyna",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/reyna.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Leer",
+     "icon": "/assets/valorant-api/abilities/reyna-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Devour",
+     "icon": "/assets/valorant-api/abilities/reyna-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Dismiss",
+     "icon": "/assets/valorant-api/abilities/reyna-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Empress",
+     "icon": "/assets/valorant-api/abilities/reyna-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Vitality",
+     "icon": null
+    }
+   ]
+  },
+  "omen": {
+   "name": "Omen",
+   "role": "Controller",
+   "icon": "/assets/valorant-api/agents/omen.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Shrouded Step",
+     "icon": "/assets/valorant-api/abilities/omen-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Paranoia",
+     "icon": "/assets/valorant-api/abilities/omen-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Dark Cover",
+     "icon": "/assets/valorant-api/abilities/omen-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "From the Shadows",
+     "icon": "/assets/valorant-api/abilities/omen-x.png"
+    }
+   ]
+  },
+  "jett": {
+   "name": "Jett",
+   "role": "Duelist",
+   "icon": "/assets/valorant-api/agents/jett.png",
+   "abilities": [
+    {
+     "slot": "C",
+     "name": "Cloudburst",
+     "icon": "/assets/valorant-api/abilities/jett-c.png"
+    },
+    {
+     "slot": "Q",
+     "name": "Updraft",
+     "icon": "/assets/valorant-api/abilities/jett-q.png"
+    },
+    {
+     "slot": "E",
+     "name": "Tailwind",
+     "icon": "/assets/valorant-api/abilities/jett-e.png"
+    },
+    {
+     "slot": "X",
+     "name": "Blade Storm",
+     "icon": "/assets/valorant-api/abilities/jett-x.png"
+    },
+    {
+     "slot": "Passive",
+     "name": "Drift",
+     "icon": "/assets/valorant-api/abilities/jett-passive.png"
+    }
+   ]
+  }
+ },
+ "weapons": {
+  "odin": {
+   "name": "Odin",
+   "icon": "/assets/valorant-api/weapons/odin.png"
+  },
+  "ares": {
+   "name": "Ares",
+   "icon": "/assets/valorant-api/weapons/ares.png"
+  },
+  "vandal": {
+   "name": "Vandal",
+   "icon": "/assets/valorant-api/weapons/vandal.png"
+  },
+  "warden": {
+   "name": "Warden",
+   "icon": "/assets/valorant-api/weapons/warden.png"
+  },
+  "bulldog": {
+   "name": "Bulldog",
+   "icon": "/assets/valorant-api/weapons/bulldog.png"
+  },
+  "phantom": {
+   "name": "Phantom",
+   "icon": "/assets/valorant-api/weapons/phantom.png"
+  },
+  "judge": {
+   "name": "Judge",
+   "icon": "/assets/valorant-api/weapons/judge.png"
+  },
+  "bucky": {
+   "name": "Bucky",
+   "icon": "/assets/valorant-api/weapons/bucky.png"
+  },
+  "frenzy": {
+   "name": "Frenzy",
+   "icon": "/assets/valorant-api/weapons/frenzy.png"
+  },
+  "classic": {
+   "name": "Classic",
+   "icon": "/assets/valorant-api/weapons/classic.png"
+  },
+  "bandit": {
+   "name": "Bandit",
+   "icon": "/assets/valorant-api/weapons/bandit.png"
+  },
+  "ghost": {
+   "name": "Ghost",
+   "icon": "/assets/valorant-api/weapons/ghost.png"
+  },
+  "sheriff": {
+   "name": "Sheriff",
+   "icon": "/assets/valorant-api/weapons/sheriff.png"
+  },
+  "shorty": {
+   "name": "Shorty",
+   "icon": "/assets/valorant-api/weapons/shorty.png"
+  },
+  "operator": {
+   "name": "Operator",
+   "icon": "/assets/valorant-api/weapons/operator.png"
+  },
+  "guardian": {
+   "name": "Guardian",
+   "icon": "/assets/valorant-api/weapons/guardian.png"
+  },
+  "outlaw": {
+   "name": "Outlaw",
+   "icon": "/assets/valorant-api/weapons/outlaw.png"
+  },
+  "marshal": {
+   "name": "Marshal",
+   "icon": "/assets/valorant-api/weapons/marshal.png"
+  },
+  "spectre": {
+   "name": "Spectre",
+   "icon": "/assets/valorant-api/weapons/spectre.png"
+  },
+  "stinger": {
+   "name": "Stinger",
+   "icon": "/assets/valorant-api/weapons/stinger.png"
+  },
+  "melee": {
+   "name": "Melee",
+   "icon": "/assets/valorant-api/weapons/melee.png"
+  }
+ },
+ "gear": {
+  "heavy-armor": {
+   "name": "Heavy Armor",
+   "icon": "/assets/valorant-api/gear/heavy-armor.png"
+  },
+  "light-armor": {
+   "name": "Light Armor",
+   "icon": "/assets/valorant-api/gear/light-armor.png"
+  },
+  "regen-shield": {
+   "name": "Regen Shield",
+   "icon": "/assets/valorant-api/gear/regen-shield.png"
+  }
+ },
+ "maps": {
+  "/Game/Maps/Ascent/Ascent": {
+   "name": "Ascent",
+   "minimap": "/assets/valorant-api/maps/ascent.png",
+   "xMultiplier": 7e-05,
+   "yMultiplier": -7e-05,
+   "xScalarToAdd": 0.813895,
+   "yScalarToAdd": 0.573242
+  },
+  "/Game/Maps/Bonsai/Bonsai": {
+   "name": "Split",
+   "minimap": "/assets/valorant-api/maps/split.png",
+   "xMultiplier": 7.8e-05,
+   "yMultiplier": -7.8e-05,
+   "xScalarToAdd": 0.842188,
+   "yScalarToAdd": 0.697578
+  },
+  "/Game/Maps/Canyon/Canyon": {
+   "name": "Fracture",
+   "minimap": "/assets/valorant-api/maps/fracture.png",
+   "xMultiplier": 7.8e-05,
+   "yMultiplier": -7.8e-05,
+   "xScalarToAdd": 0.556952,
+   "yScalarToAdd": 1.155886
+  },
+  "/Game/Maps/Duality/Duality": {
+   "name": "Bind",
+   "minimap": "/assets/valorant-api/maps/bind.png",
+   "xMultiplier": 5.9e-05,
+   "yMultiplier": -5.9e-05,
+   "xScalarToAdd": 0.576941,
+   "yScalarToAdd": 0.967566
+  },
+  "/Game/Maps/Foxtrot/Foxtrot": {
+   "name": "Breeze",
+   "minimap": "/assets/valorant-api/maps/breeze.png",
+   "xMultiplier": 7e-05,
+   "yMultiplier": -7e-05,
+   "xScalarToAdd": 0.465123,
+   "yScalarToAdd": 0.833078
+  },
+  "/Game/Maps/Infinity/Infinity": {
+   "name": "Abyss",
+   "minimap": "/assets/valorant-api/maps/abyss.png",
+   "xMultiplier": 8.1e-05,
+   "yMultiplier": -8.1e-05,
+   "xScalarToAdd": 0.5,
+   "yScalarToAdd": 0.5
+  },
+  "/Game/Maps/Jam/Jam": {
+   "name": "Lotus",
+   "minimap": "/assets/valorant-api/maps/lotus.png",
+   "xMultiplier": 7.2e-05,
+   "yMultiplier": -7.2e-05,
+   "xScalarToAdd": 0.454789,
+   "yScalarToAdd": 0.917752
+  },
+  "/Game/Maps/Juliett/Juliett": {
+   "name": "Sunset",
+   "minimap": "/assets/valorant-api/maps/sunset.png",
+   "xMultiplier": 7.8e-05,
+   "yMultiplier": -7.8e-05,
+   "xScalarToAdd": 0.5,
+   "yScalarToAdd": 0.515625
+  },
+  "/Game/Maps/Pitt/Pitt": {
+   "name": "Pearl",
+   "minimap": "/assets/valorant-api/maps/pearl.png",
+   "xMultiplier": 7.8e-05,
+   "yMultiplier": -7.8e-05,
+   "xScalarToAdd": 0.480469,
+   "yScalarToAdd": 0.916016
+  },
+  "/Game/Maps/Plummet/Plummet": {
+   "name": "Summit",
+   "minimap": "/assets/valorant-api/maps/summit.png",
+   "xMultiplier": 7.5e-05,
+   "yMultiplier": -7.5e-05,
+   "xScalarToAdd": 0.047401,
+   "yScalarToAdd": 0.978891
+  },
+  "/Game/Maps/Port/Port": {
+   "name": "Icebox",
+   "minimap": "/assets/valorant-api/maps/icebox.png",
+   "xMultiplier": 7.2e-05,
+   "yMultiplier": -7.2e-05,
+   "xScalarToAdd": 0.460214,
+   "yScalarToAdd": 0.304687
+  },
+  "/Game/Maps/Rook/Rook": {
+   "name": "Corrode",
+   "minimap": "/assets/valorant-api/maps/corrode.png",
+   "xMultiplier": 7e-05,
+   "yMultiplier": -7e-05,
+   "xScalarToAdd": 0.526158,
+   "yScalarToAdd": 0.5
+  },
+  "/Game/Maps/Triad/Triad": {
+   "name": "Haven",
+   "minimap": "/assets/valorant-api/maps/haven.png",
+   "xMultiplier": 7.5e-05,
+   "yMultiplier": -7.5e-05,
+   "xScalarToAdd": 1.09345,
+   "yScalarToAdd": 0.642728
+  }
+ }
+}

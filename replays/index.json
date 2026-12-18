@@ -1,0 +1,19 @@
+{
+ "matches": [
+  {
+   "id": "bfeb7d1e2ea3e40254dbf165e30ef756",
+   "map": "Haven",
+   "rounds": 23,
+   "teams": [
+    {
+     "team": "Red",
+     "wins": 13
+    },
+    {
+     "team": "Blue",
+     "wins": 10
+    }
+   ]
+  }
+ ]
+}
