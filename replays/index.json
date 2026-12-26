@@ -1,0 +1,79 @@
+{
+ "matches": [
+  {
+   "id": "5e85e3a253ed11d6b8f9dc1888ee6399",
+   "map": "Summit",
+   "rounds": 24,
+   "teams": [
+    {
+     "team": "Red",
+     "wins": 13
+    },
+    {
+     "team": "Blue",
+     "wins": 11
+    }
+   ]
+  },
+  {
+   "id": "14b82f009fb2f4e64e1c6dcb13ea53f7",
+   "map": "Abyss",
+   "rounds": 18,
+   "teams": [
+    {
+     "team": "Red",
+     "wins": 13
+    },
+    {
+     "team": "Blue",
+     "wins": 5
+    }
+   ]
+  },
+  {
+   "id": "3d0b55f0776209796f2d90a0c348bebe",
+   "map": "Corrode",
+   "rounds": 20,
+   "teams": [
+    {
+     "team": "Red",
+     "wins": 13
+    },
+    {
+     "team": "Blue",
+     "wins": 7
+    }
+   ]
+  },
+  {
+   "id": "245f11fd2a89eabd5e6b34bd1f2b70bf",
+   "map": "Bind",
+   "rounds": 17,
+   "teams": [
+    {
+     "team": "Blue",
+     "wins": 13
+    },
+    {
+     "team": "Red",
+     "wins": 4
+    }
+   ]
+  },
+  {
+   "id": "bfeb7d1e2ea3e40254dbf165e30ef756",
+   "map": "Haven",
+   "rounds": 23,
+   "teams": [
+    {
+     "team": "Red",
+     "wins": 13
+    },
+    {
+     "team": "Blue",
+     "wins": 10
+    }
+   ]
+  }
+ ]
+}
